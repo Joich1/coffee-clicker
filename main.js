@@ -120,23 +120,28 @@ function caulcularcps() {
 
 function formatarNumero(num) {
     if (num < 1000) return Math.floor(num).toString();
-    if (num < 1_000_000) return (num / 1000).toFixed(1).replace('.', ',') + 'K';
-    if (num < 1_000_000_000) return (num / 1_000_000).toFixed(1).replace('.', ',') + 'M';
-    if (num < 1_000_000_000_000) return (num / 1_000_000_000).toFixed(1).replace('.', ',') + 'B';
-    if (num < 1_000_000_000_000_000) return (num / 1_000_000_000_000).toFixed(1).replace('.', ',') + 'T';
-    if (num < 1_000_000_000_000_000_000) return (num / 1_000_000_000_000_000).toFixed(1).replace('.', ',') + 'Qa';
-    if (num < 1_000_000_000_000_000_000_000) return (num / 1_000_000_000_000_000_000).toFixed(1).replace('.', ',') + 'QI';
-    if (num < 1_000_000_000_000_000_000_000_000) return (num / 1_000_000_000_000_000_000_000).toFixed(1).replace('.', ',') + 'Sx';
-    if (num < 1_000_000_000_000_000_000_000_000_000) return (num / 1_000_000_000_000_000_000_000_000).toFixed(1).replace('.', ',') + 'Sp';
-    if (num < 1_000_000_000_000_000_000_000_000_000_000) return (num / 1_000_000_000_000_000_000_000_000_000).toFixed(1).replace('.', ',') + 'Oc';
-    if (num < 1_000_000_000_000_000_000_000_000_000_000_000) return (num / 1_000_000_000_000_000_000_000_000_000_000).toFixed(1).replace('.', ',') + 'No';
-    if (num < 1_000_000_000_000_000_000_000_000_000_000_000_000) return (num / 1_000_000_000_000_000_000_000_000_000_000_000).toFixed(1).replace('.', ',') + 'Dc';
-    if (num < 1_000_000_000_000_000_000_000_000_000_000_000_000_000) return (num / 1_000_000_000_000_000_000_000_000_000_000_000_000).toFixed(1).replace('.', ',') + 'Ud';
-    if (num < 1_000_000_000_000_000_000_000_000_000_000_000_000_000_000) return (num / 1_000_000_000_000_000_000_000_000_000_000_000_000_000).toFixed(1).replace('.', ',') + 'Dd';
-    if (num < 1_000_000_000_000_000_000_000_000_000_000_000_000_000_000_000) return (num / 1_000_000_000_000_000_000_000_000_000_000_000_000_000_000).toFixed(1).replace('.', ',') + 'Td';
-    if (num < 1_000_000_000_000_000_000_000_000_000_000_000_000_000_000_000_000) return (num / 1_000_000_000_000_000_000_000_000_000_000_000_000_000_000_000).toFixed(1).replace('.', ',') + 'QaD';
-    return (num / 1_000_000_000_000_000_000_000_000_000_000_000_000_000_000_000_000_000).toFixed(1).replace('.', ',') + 'QiD';
-} 
+    if (num < 1e6) return (num / 1e3).toFixed(1).replace('.', ',') + 'K';
+    if (num < 1e9) return (num / 1e6).toFixed(1).replace('.', ',') + 'M';
+    if (num < 1e12) return (num / 1e9).toFixed(1).replace('.', ',') + 'B';
+    if (num < 1e15) return (num / 1e12).toFixed(1).replace('.', ',') + 'T';
+    if (num < 1e18) return (num / 1e15).toFixed(1).replace('.', ',') + 'Qa';
+    if (num < 1e21) return (num / 1e18).toFixed(1).replace('.', ',') + 'Qi';
+    if (num < 1e24) return (num / 1e21).toFixed(1).replace('.', ',') + 'Sx';
+    if (num < 1e27) return (num / 1e24).toFixed(1).replace('.', ',') + 'Sp';
+    if (num < 1e30) return (num / 1e27).toFixed(1).replace('.', ',') + 'Oc';
+    if (num < 1e33) return (num / 1e30).toFixed(1).replace('.', ',') + 'No';
+    if (num < 1e36) return (num / 1e33).toFixed(1).replace('.', ',') + 'Dc';
+    if (num < 1e39) return (num / 1e36).toFixed(1).replace('.', ',') + 'Ud';
+    if (num < 1e42) return (num / 1e39).toFixed(1).replace('.', ',') + 'Dd';
+    if (num < 1e45) return (num / 1e42).toFixed(1).replace('.', ',') + 'Td';
+    if (num < 1e48) return (num / 1e45).toFixed(1).replace('.', ',') + 'QaD';
+    if (num < 1e51) return (num / 1e48).toFixed(1).replace('.', ',') + 'QiD';
+    if (num < 1e54) return (num / 1e51).toFixed(1).replace('.', ',') + 'SxD';
+    if (num < 1e57) return (num / 1e54).toFixed(1).replace('.', ',') + 'SpD';
+    if (num < 1e60) return (num / 1e57).toFixed(1).replace('.', ',') + 'OcD';
+    if (num < 1e63) return (num / 1e60).toFixed(1).replace('.', ',') + 'NoD';
+    return (num / 1e63).toFixed(1).replace('.', ',') + 'Vg';
+}
 
 function attcafe() {
     contador.textContent = formatarNumero(cafes);
