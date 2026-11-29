@@ -8,6 +8,7 @@ Jogo incremental (idle/clicker) inspirado no clássico Cookie Clicker, desenvolv
 - Produção automática por segundo (Coador, Barista, Expresso) com cálculo progressivo de custos
 - Salvamento automático do progresso no navegador via `localStorage`
 - Atualização dinâmica do contador diretamente no título da aba do navegador
+- Funcionamento Offline
 
 ## Tecnologias
 
