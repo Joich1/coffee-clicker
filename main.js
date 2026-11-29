@@ -181,7 +181,7 @@ function formatarNumero(num) {
     if (num < 1e180) return (num / 1e177).toFixed(1).replace('.', ',') + 'OcQq';
     if (num < 1e183) return (num / 1e180).toFixed(1).replace('.', ',') + 'NoQq';
     return (num / 1e183).toFixed(1).replace('.', ',') + 'SxG';
-
+}
 function attcafe() {
     contador.textContent = formatarNumero(cafes);
     cps.textContent = formatarNumero(cafesporsegundo);
