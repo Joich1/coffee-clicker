@@ -301,7 +301,21 @@ function carregarJogo() {
 }
 
 /* teste isso, vcai tirar depois*/
+function resetarJogo() {
+    localStorage.removeItem('coffeeClickerSave');
+    cafes = 0;
+    cafesporsegundo = 0;
+    segundosOffline = 0;
+    poderclique = 1;
+    custoUpgradeClique = 1000;
 
+    itensLoja.forEach((item) => {
+        item.quantidade = 0;
+        item.custo = item.cBase;
+    });
+
+    attcafe();
+}
 
 btnReset.addEventListener('click', resetarJogo);
 
