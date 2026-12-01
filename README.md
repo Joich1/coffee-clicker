@@ -18,7 +18,7 @@ Jogo incremental (idle/clicker) inspirado no clássico Cookie Clicker, desenvolv
 
 ## Capturas de tela
 
-![Tela inicial do jogo](./prints/Screenshot_4.png)
+![Tela inicial da página](./prints/Screenshot_4.png)
 
 ## Como rodar localmente
 
