@@ -114,7 +114,7 @@ const itensLoja = [
         id: 'teste2',
         cBase: 1,
         custo: 1,
-        producao: 999999999999999,
+        producao: 1e177,
         quantidade: 0,
         btn: document.getElementById('btnteste2'),
         custo2: document.getElementById('cteste2'),
