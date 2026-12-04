@@ -111,10 +111,10 @@ const itensLoja = [
         qtd2: document.getElementById('qtdteste')
     },
     {
-        id: 'teste2',
-        cBase: 1,
-        custo: 1,
-        producao: 1e177,
+        id: 'Tacaliuras',
+        cBase: 1e98,
+        custo: 1e98,
+        producao: 1e102,
         quantidade: 0,
         btn: document.getElementById('btnteste2'),
         custo2: document.getElementById('cteste2'),
@@ -346,4 +346,4 @@ setInterval(() => {
 setInterval(() => {
     cafes += cafesporsegundo;
     attcafe();
-}, 1000);
+}, 1);
