@@ -346,4 +346,4 @@ setInterval(() => {
 setInterval(() => {
     cafes += cafesporsegundo;
     attcafe();
-}, 1);
+}, 1000);
